@@ -2,7 +2,7 @@
 
 Projeto de horários de ônibus metropolitanos, ônibus e vans suplementares de Sabará (MG),
 usados pelo app Bus Sabará.
-© 2026 ACS Info Corporation
+© 2026 ACS Info
 
 **Projeto não oficial**, sem ligação com o DER-MG nem com a Prefeitura de Sabará.
 Confirme o horário com o operador da linha.
