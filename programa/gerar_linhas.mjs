@@ -82,7 +82,7 @@ const linhas = Object.entries(LINHAS).map(([numero, [origem, destino, tarifa, ex
 });
 linhas.push(...vans);
 fs.writeFileSync(new URL('../linhas.json', import.meta.url), JSON.stringify({
-  exemplo: false, geradoEm: BAIXADO_EM, fonte: `Ônibus: DER-MG (${BAIXADO_EM.split('-').reverse().join('/')}). Vans: Prefeitura de Sabará (PDF de 02/10/2026)`,
+  formato: 1, exemplo: false, geradoEm: BAIXADO_EM, fonte: `Ônibus: DER-MG (${BAIXADO_EM.split('-').reverse().join('/')}). Vans: Prefeitura de Sabará (PDF de 02/10/2026)`,
   legendas: { RI: 'a viagem termina em um ponto intermediário, antes do ponto final', PI: 'sai de um ponto intermediário, e não do ponto inicial' }, linhas,
 }, null, 1) + '\n');
 console.log(linhas.length, 'linhas;', linhas.filter((l) => l.sentidos[0].ruas.length).length, 'com ruas;', linhas.reduce((n, l) => n + l.sentidos.reduce((m, s) => m + Object.values(s.horarios).flat().length, 0), 0), 'horários');

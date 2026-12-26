@@ -23,3 +23,15 @@ Precisa do Node.js 22 ou mais novo:
 node programa/baixar.mjs
 node programa/gerar_linhas.mjs
 ```
+
+## Atualização automática
+
+Todo dia de madrugada, o robô (`.github/workflows/atualizar.yml`) baixa os
+arquivos do DER-MG, confere e publica o `linhas.json`. O app busca esse arquivo.
+
+Se uma linha sumir ou perder muitos horários, ele não publica nada e a execução
+aparece com erro na aba Actions. Se a mudança for real, use **Run workflow** e
+marque a opção de publicar mesmo assim.
+
+As vans (`programa/vans.mjs`) e as tarifas (`programa/gerar_linhas.mjs`) vêm de
+PDFs e são atualizadas à mão.
