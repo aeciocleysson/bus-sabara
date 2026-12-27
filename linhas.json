@@ -1,8 +1,8 @@
 {
  "formato": 1,
  "exemplo": false,
- "geradoEm": "2026-12-26",
- "fonte": "Ônibus: DER-MG (26/12/2026). Vans: Prefeitura de Sabará (PDF de 02/10/2026)",
+ "geradoEm": "2026-12-27",
+ "fonte": "Ônibus: DER-MG (27/12/2026). Vans: Prefeitura de Sabará (PDF de 02/10/2026)",
  "legendas": {
   "RI": "a viagem termina em um ponto intermediário, antes do ponto final",
   "PI": "sai de um ponto intermediário, e não do ponto inicial"
